@@ -8,4 +8,4 @@ Important links:
 
 Project:  
 [Microscope - Scraper](https://github.com/code-for-venezuela/c4v-py/projects/2)  
-[Microscope - Scraper](https://github.com/code-for-venezuela/c4v-py/projects/3)
+[Microscope - Classifier](https://github.com/code-for-venezuela/c4v-py/projects/3)
