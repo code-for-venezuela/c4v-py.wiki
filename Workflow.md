@@ -15,7 +15,7 @@ If you are totally new to working with **Git & GitHub**, below there is a refere
   ```git branch feature/i51``` - to create the new branch *feature/i{issueNumber}* or *bugfix/i{issueNumber}*  
   ```git checkout to-new-branch```   - you could also use `git checkout -b feature/i51` to create and checkout the new branch  
   ```git stash pop``` - after this, hopefully no merging conflicts exists, but in case they do, use PyCharm UI to resolve them.  
-4. Finally we are ready to commit to our new branch.  I use PyCharm commit tab to select files and add corresponding commit message.  It might be a good idea to start all commit messages including the issue number, like so: `#i51: ignore unwanted files`. Remember to keep the commit message descriptive but short.
+4. Finally we are ready to commit to our new branch.  I use PyCharm commit tab to select files and add corresponding commit message.  It might be a good idea to start all commit messages including the issue number, like so: `#51: ignore unwanted files`. Remember to keep the commit message descriptive but short.
 5. Use PyCharm to push your changes, a remote branch with the same name as the local will be automatically created.
 
 ### Creating PRs with GitHub
