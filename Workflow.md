@@ -1,7 +1,7 @@
 If you are already familiar and have your own way of doing things, please continue with your preferences.  Feel free to add it here or if you'd like to improve the one written down, you are welcome todo so.  
 
 ## Workflow Proposal
-[Diagram Workflow](https://drive.google.com/file/d/1mgD4VJznw8nD_Q5UtGJLxSyUEouda3N5/view?usp=sharing)
+![WorkflowProposal](https://user-images.githubusercontent.com/33189720/113511973-1cd6c600-9528-11eb-8670-0e44e4afd023.png)
 
 If you are totally new to working with **Git & GitHub**, below there is a reference you can use. 
 
