@@ -17,5 +17,5 @@
 5. Use PyCharm to push your changes
 6. Create pull request and wait for feedback 😃
 
-### Create pull request:  
+### Creating pull request:  
 TBD
