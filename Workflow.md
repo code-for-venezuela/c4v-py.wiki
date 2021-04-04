@@ -1,9 +1,11 @@
+If you already are familiar and have your own way of doing things, please continue with your preferences. Feel free to add it here or if you'd like to improve the one written down, you are welcome todo so.  
+
 ## Workflow Proposal
 [Diagram Workflow](https://drive.google.com/file/d/1mgD4VJznw8nD_Q5UtGJLxSyUEouda3N5/view?usp=sharing)
 
+If you are totally new to working with **Git & GitHub**, below there is a reference you can use. 
 
-
-### Working with git (locally):  
+### Working with git (locally)   
 1. Make sure I am on `master`,  
  ```git pull```  
 2. Work through my changes (still on `master` branch)
