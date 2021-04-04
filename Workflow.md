@@ -3,7 +3,7 @@
 
 
 
-### Min's way of working with git:  
+### Working with git (locally):  
 1. Make sure I am on `master`,  
  ```git pull```  
 2. Work through my changes (still on `master` branch)
