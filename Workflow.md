@@ -19,5 +19,5 @@ If you are totally new to working with **Git & GitHub**, below there is a refere
 5. Use PyCharm to push your changes, a remote branch with the same name as the local will be automatically created.
 
 ### Creating PRs with GitHub
-1. Visit the Pull Request tab and create a PR from the recently added.  Include issue on the PR.  
+1. Visit the Pull Request tab and create a PR from the recently added.  Link the issue on the PR.  
 2. Sit, relax and wait for feedback 😃
